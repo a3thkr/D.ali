@@ -280,7 +280,7 @@
 
     <div class="header">
         <button class="menu-btn" onclick="openNav()">☰</button>
-        <div class="title-right">موقع ذاكر</div>
+        <div class="title-right">اذكار وطاعات</div>
     </div>
 
     <div id="backdrop" class="backdrop" onclick="closeNav()"></div>
@@ -365,7 +365,7 @@
                     item.onclick = () => {
                         showSection('surah-view');
                         document.getElementById('surah-title').textContent = s.name;
-                        document.getElementById('quran-content').textContent = "جارِ جلب الآيات...";
+                        document.getElementById('quran-content').textContent = "جارِ تحميل الآيات...";
                         fetch(`https://api.alquran.cloud/v1/surah/${s.number}`)
                             .then(r => r.json())
                             .then(d => {
